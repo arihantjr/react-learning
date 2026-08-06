@@ -1,0 +1,50 @@
+body{
+    margin :0px;
+    padding :0px;
+    box-sizing : border-box;
+}
+.div{
+    display :flex;
+    justify-content :center;
+    align-items :center;
+}
+
+.heading{
+    display :flex;
+    justify-content :space-between;
+    align-items :center;
+    color :white;
+    margin-bottom :20px;
+}
+.btn{
+    border : none;
+    background-color :white;
+    font-size :18px
+}
+.search{
+    width :400px;
+    height :30px;
+    text-align: center;
+    border-radius :10px;
+}
+.bt{
+    border : none;
+    background-color :white;
+    font-size :18px
+}
+.last{
+    display :flex;
+    justify-content :space-between;
+    align-items :center;
+    margin-right :20px;
+}
+.logo{
+    margin-left :20px;
+}
+.btn1{
+    border :none;
+    background-color:white;
+    font-size :18px;
+    margin-Left :20px;
+
+}

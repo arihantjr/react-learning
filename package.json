@@ -1,43 +1,32 @@
 {
-<<<<<<< HEAD
   "name": "project-1",
-=======
-  "name": "react",
->>>>>>> e1693bbc6f84eea36ff6cf005d14b82da2f723e7
   "version": "1.0.0",
-  "description": "",
+  "description": "React Shopping Card Project",
+  "type": "commonjs",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "parcel index.html",
+    "build": "parcel build index.html"
   },
-<<<<<<< HEAD
-=======
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/arihantjr/react-learning.git"
+    "url": "git+https://github.com/arihantjr/learningphase.git"
   },
->>>>>>> e1693bbc6f84eea36ff6cf005d14b82da2f723e7
-  "keywords": [],
-  "author": "",
+  "keywords": [
+    "react",
+    "parcel",
+    "shopping-card"
+  ],
+  "author": "Arihant Raja J R",
   "license": "ISC",
-  "type": "commonjs",
-<<<<<<< HEAD
-  "dependencies": {
-    "react": "^19.2.8",
-    "react-dom": "^19.2.8"
-  },
-  "devDependencies": {
-    "parcel": "^2.16.4"
-=======
   "bugs": {
-    "url": "https://github.com/arihantjr/react-learning/issues"
+    "url": "https://github.com/arihantjr/learningphase/issues"
   },
-  "homepage": "https://github.com/arihantjr/react-learning#readme",
-  "devDependencies": {
-    "parcel": "^2.16.4"
-  },
+  "homepage": "https://github.com/arihantjr/learningphase#readme",
   "dependencies": {
     "react": "^19.2.8",
     "react-dom": "^19.2.8"
->>>>>>> e1693bbc6f84eea36ff6cf005d14b82da2f723e7
+  },
+  "devDependencies": {
+    "parcel": "^2.16.4"
   }
 }
